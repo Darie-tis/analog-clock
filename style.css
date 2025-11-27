@@ -1,0 +1,55 @@
+body{
+    background-image: url(poza.jpg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.clock{
+    display: flex;
+    width: 500px;
+    height: 500px;
+    border: 20px solid white;
+    border-radius: 100%;
+
+}
+.clock-face {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform: translateY(-3px); 
+    }
+#secondHand{
+    width: 50%;
+    height: 6px;
+    background: rgb(216, 51, 216);
+    position: absolute;
+    top: 50%;
+    transform-origin: 100%;
+    transform: rotate(90deg);
+    transition : all 0.05s;
+    transition-timing-function: cubic-bezier(0, 3.16, 1, 1);
+}
+#minutesHand{
+    width: 50%;
+    height: 6px;
+    background: rgb(139, 130, 218);
+    position: absolute;
+    top: 50%;
+    transform-origin: 100%;
+    transform: rotate(90deg);
+    transition : all 0.05s;
+    transition-timing-function: cubic-bezier(0, 3.16, 1, 1);
+}
+#hourHand{
+    width: 50%;
+    height: 6px;
+    background: rgb(184, 28, 28);
+    position: absolute;
+    top: 50%;
+    transform-origin: 100%;
+    transform: rotate(90deg);
+    transition : all 0.05s;
+    transition-timing-function: cubic-bezier(0, 3.16, 1, 1);
+}
